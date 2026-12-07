@@ -1,7 +1,7 @@
 {
   "meta": {
     "sumber": "Yahoo Finance (endpoint tidak resmi) + model estimasi heuristik",
-    "diperbarui": "2026-12-04T20:44:35.434766+07:00",
+    "diperbarui": "2026-12-07T17:44:23.565860+07:00",
     "catatan": "Bukan rekomendasi investasi. Nilai Wajar & rating dihasilkan dari model estimasi sederhana."
   },
   "saham": [
@@ -9,18 +9,18 @@
       "kode": "BBCA",
       "nama": "PT Bank Central Asia Tbk",
       "sektor": "",
-      "harga": 6100,
-      "nilai_wajar": 6100,
+      "harga": 6050,
+      "nilai_wajar": 6050,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 2.52,
-        "mingguan": 1.67,
-        "bulanan": 23.73,
-        "ytd": -23.99,
-        "satu_tahun": -25.84,
-        "tiga_tahun": -31.46
+        "harian": -0.82,
+        "mingguan": 1.68,
+        "bulanan": 16.35,
+        "ytd": -24.61,
+        "satu_tahun": -27.11,
+        "tiga_tahun": -30.86
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -34,18 +34,18 @@
       "kode": "BBRI",
       "nama": "PT Bank Rakyat Indonesia (Persero) Tbk",
       "sektor": "",
-      "harga": 3100,
-      "nilai_wajar": 3100,
+      "harga": 3080,
+      "nilai_wajar": 3080,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 0.98,
-        "mingguan": 0.0,
-        "bulanan": 15.24,
-        "ytd": -14.84,
-        "satu_tahun": -15.99,
-        "tiga_tahun": -43.12
+        "harian": -0.65,
+        "mingguan": 0.33,
+        "bulanan": 9.61,
+        "ytd": -15.38,
+        "satu_tahun": -15.62,
+        "tiga_tahun": -42.7
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -59,18 +59,18 @@
       "kode": "BMRI",
       "nama": "PT Bank Mandiri (Persero) Tbk",
       "sektor": "",
-      "harga": 4000,
-      "nilai_wajar": 4000,
+      "harga": 3960,
+      "nilai_wajar": 3960,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 0.0,
-        "mingguan": -0.5,
-        "bulanan": 11.11,
-        "ytd": -21.18,
-        "satu_tahun": -18.7,
-        "tiga_tahun": -33.05
+        "harian": -1.0,
+        "mingguan": -4.12,
+        "bulanan": 7.03,
+        "ytd": -21.97,
+        "satu_tahun": -19.18,
+        "tiga_tahun": -30.53
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -84,18 +84,18 @@
       "kode": "BBNI",
       "nama": "PT Bank Negara Indonesia (Persero) Tbk",
       "sektor": "",
-      "harga": 3640,
-      "nilai_wajar": 3640,
+      "harga": 3600,
+      "nilai_wajar": 3600,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 0.55,
-        "mingguan": 0.83,
-        "bulanan": 14.83,
-        "ytd": -14.55,
-        "satu_tahun": -15.55,
-        "tiga_tahun": -31.32
+        "harian": -1.1,
+        "mingguan": -1.91,
+        "bulanan": 5.88,
+        "ytd": -15.49,
+        "satu_tahun": -16.08,
+        "tiga_tahun": -29.06
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -109,18 +109,18 @@
       "kode": "TLKM",
       "nama": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
       "sektor": "",
-      "harga": 2120,
-      "nilai_wajar": 2120,
+      "harga": 2080,
+      "nilai_wajar": 2080,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 1.92,
-        "mingguan": 3.92,
-        "bulanan": 12.47,
-        "ytd": -38.9,
-        "satu_tahun": -41.6,
-        "tiga_tahun": -44.94
+        "harian": -1.89,
+        "mingguan": 0.0,
+        "bulanan": 5.05,
+        "ytd": -40.06,
+        "satu_tahun": -43.78,
+        "tiga_tahun": -47.21
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -134,17 +134,17 @@
       "kode": "ASII",
       "nama": "PT Astra International Tbk",
       "sektor": "",
-      "harga": 5700,
-      "nilai_wajar": 5700,
+      "harga": 5650,
+      "nilai_wajar": 5650,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 2.24,
-        "mingguan": -0.87,
-        "bulanan": 16.33,
-        "ytd": -16.18,
-        "satu_tahun": -15.24,
+        "harian": -0.88,
+        "mingguan": -1.74,
+        "bulanan": 13.0,
+        "ytd": -16.91,
+        "satu_tahun": -15.67,
         "tiga_tahun": -0.44
       },
       "fundamental": {
@@ -159,18 +159,18 @@
       "kode": "UNVR",
       "nama": "PT Unilever Indonesia Tbk",
       "sektor": "",
-      "harga": 1665,
-      "nilai_wajar": 1665,
+      "harga": 1640,
+      "nilai_wajar": 1640,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 0.91,
-        "mingguan": 0.0,
-        "bulanan": 19.78,
-        "ytd": -36.45,
-        "satu_tahun": -39.89,
-        "tiga_tahun": -54.01
+        "harian": -1.5,
+        "mingguan": -2.96,
+        "bulanan": 8.25,
+        "ytd": -37.4,
+        "satu_tahun": -39.48,
+        "tiga_tahun": -53.28
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -191,11 +191,11 @@
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
         "harian": 0.0,
-        "mingguan": 1.76,
-        "bulanan": 21.94,
+        "mingguan": 1.05,
+        "bulanan": 14.23,
         "ytd": -10.53,
-        "satu_tahun": -11.89,
-        "tiga_tahun": -32.32
+        "satu_tahun": -10.25,
+        "tiga_tahun": -34.17
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -209,18 +209,18 @@
       "kode": "INDF",
       "nama": "PT Indofood Sukses Makmur Tbk",
       "sektor": "",
-      "harga": 7425,
-      "nilai_wajar": 7425,
+      "harga": 7300,
+      "nilai_wajar": 7300,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 0.68,
-        "mingguan": 3.12,
-        "bulanan": 12.5,
-        "ytd": 11.24,
-        "satu_tahun": 5.69,
-        "tiga_tahun": 14.67
+        "harian": -1.68,
+        "mingguan": 1.39,
+        "bulanan": 6.18,
+        "ytd": 9.36,
+        "satu_tahun": 2.82,
+        "tiga_tahun": 14.06
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -240,12 +240,12 @@
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": -2.52,
+        "harian": 0.0,
         "mingguan": -5.49,
-        "bulanan": 6.9,
+        "bulanan": 2.65,
         "ytd": -35.68,
-        "satu_tahun": -34.87,
-        "tiga_tahun": -53.31
+        "satu_tahun": -33.19,
+        "tiga_tahun": -52.89
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -259,18 +259,18 @@
       "kode": "SMGR",
       "nama": "PT Semen Indonesia (Persero) Tbk",
       "sektor": "",
-      "harga": 1540,
-      "nilai_wajar": 1540,
+      "harga": 1580,
+      "nilai_wajar": 1580,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 0.33,
-        "mingguan": -3.75,
-        "bulanan": 14.93,
-        "ytd": -42.11,
-        "satu_tahun": -45.0,
-        "tiga_tahun": -75.84
+        "harian": 2.6,
+        "mingguan": 2.93,
+        "bulanan": 11.66,
+        "ytd": -40.6,
+        "satu_tahun": -45.7,
+        "tiga_tahun": -74.92
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -284,18 +284,18 @@
       "kode": "ADRO",
       "nama": "PT Alamtri Resources Indonesia Tbk",
       "sektor": "",
-      "harga": 2600,
-      "nilai_wajar": 2600,
+      "harga": 2570,
+      "nilai_wajar": 2570,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": -0.38,
-        "mingguan": 7.0,
-        "bulanan": 10.64,
-        "ytd": 42.86,
-        "satu_tahun": 43.65,
-        "tiga_tahun": 3.59
+        "harian": -1.15,
+        "mingguan": 4.05,
+        "bulanan": 11.26,
+        "ytd": 41.21,
+        "satu_tahun": 41.6,
+        "tiga_tahun": 0.39
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -309,18 +309,18 @@
       "kode": "PTBA",
       "nama": "PT Bukit Asam (Persero) Tbk",
       "sektor": "",
-      "harga": 3160,
-      "nilai_wajar": 3160,
+      "harga": 3100,
+      "nilai_wajar": 3100,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": -1.25,
-        "mingguan": 5.33,
-        "bulanan": 4.64,
-        "ytd": 36.21,
-        "satu_tahun": 37.39,
-        "tiga_tahun": 30.58
+        "harian": -1.9,
+        "mingguan": 1.31,
+        "bulanan": 4.03,
+        "ytd": 33.62,
+        "satu_tahun": 34.78,
+        "tiga_tahun": 28.63
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -334,18 +334,18 @@
       "kode": "ANTM",
       "nama": "PT Antam (Persero) Tbk",
       "sektor": "",
-      "harga": 2770,
-      "nilai_wajar": 2770,
+      "harga": 2800,
+      "nilai_wajar": 2800,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": -1.07,
-        "mingguan": 1.84,
-        "bulanan": 6.54,
-        "ytd": -13.71,
-        "satu_tahun": -4.48,
-        "tiga_tahun": 58.74
+        "harian": 1.08,
+        "mingguan": 2.56,
+        "bulanan": 4.09,
+        "ytd": -12.77,
+        "satu_tahun": -3.78,
+        "tiga_tahun": 66.17
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -359,18 +359,18 @@
       "kode": "MDKA",
       "nama": "PT Merdeka Copper Gold Tbk",
       "sektor": "",
-      "harga": 2010,
-      "nilai_wajar": 2010,
+      "harga": 2030,
+      "nilai_wajar": 2030,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": -1.47,
-        "mingguan": 8.06,
-        "bulanan": 9.24,
-        "ytd": -13.73,
-        "satu_tahun": -10.67,
-        "tiga_tahun": -20.24
+        "harian": 1.0,
+        "mingguan": -0.98,
+        "bulanan": 0.5,
+        "ytd": -12.88,
+        "satu_tahun": -8.97,
+        "tiga_tahun": -17.81
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -384,18 +384,18 @@
       "kode": "PGAS",
       "nama": "PT Perusahaan Gas Negara (Persero) Tbk",
       "sektor": "",
-      "harga": 1605,
-      "nilai_wajar": 1605,
+      "harga": 1585,
+      "nilai_wajar": 1585,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 0.94,
-        "mingguan": 4.22,
-        "bulanan": 17.15,
-        "ytd": -16.84,
-        "satu_tahun": -13.24,
-        "tiga_tahun": 43.95
+        "harian": -1.25,
+        "mingguan": 3.59,
+        "bulanan": 10.84,
+        "ytd": -17.88,
+        "satu_tahun": -13.15,
+        "tiga_tahun": 43.44
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -409,18 +409,18 @@
       "kode": "EXCL",
       "nama": "PT XLSMART Telecom Sejahtera Tbk",
       "sektor": "",
-      "harga": 1830,
-      "nilai_wajar": 1830,
+      "harga": 1870,
+      "nilai_wajar": 1870,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": -0.27,
-        "mingguan": 5.48,
-        "bulanan": 17.31,
-        "ytd": -51.2,
-        "satu_tahun": -36.68,
-        "tiga_tahun": -10.73
+        "harian": 2.19,
+        "mingguan": 0.81,
+        "bulanan": 25.08,
+        "ytd": -50.13,
+        "satu_tahun": -41.56,
+        "tiga_tahun": -8.33
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -441,11 +441,11 @@
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
         "harian": 0.0,
-        "mingguan": 2.32,
-        "bulanan": -3.64,
+        "mingguan": 6.0,
+        "bulanan": -4.33,
         "ytd": -22.74,
-        "satu_tahun": -22.29,
-        "tiga_tahun": -45.25
+        "satu_tahun": -22.51,
+        "tiga_tahun": -45.36
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -459,18 +459,18 @@
       "kode": "AKRA",
       "nama": "PT AKR Corporindo Tbk",
       "sektor": "",
-      "harga": 1280,
-      "nilai_wajar": 1280,
+      "harga": 1240,
+      "nilai_wajar": 1240,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": 1.19,
-        "mingguan": -1.16,
-        "bulanan": -1.54,
-        "ytd": 0.0,
-        "satu_tahun": -2.66,
-        "tiga_tahun": -8.9
+        "harian": -3.12,
+        "mingguan": -3.5,
+        "bulanan": -9.49,
+        "ytd": -3.12,
+        "satu_tahun": -3.12,
+        "tiga_tahun": -11.11
       },
       "fundamental": {
         "volume_rata3bulan": null,
@@ -484,18 +484,18 @@
       "kode": "CPIN",
       "nama": "PT Charoen Pokphand Indonesia Tbk",
       "sektor": "",
-      "harga": 2310,
-      "nilai_wajar": 2310,
+      "harga": 2300,
+      "nilai_wajar": 2300,
       "kesehatan_financial": "Wajar",
       "rating_arus_kas": "Wajar",
       "rating_pertumbuhan": "Wajar",
       "kinerja": {
-        "harian": -0.86,
-        "mingguan": -0.43,
-        "bulanan": -2.53,
-        "ytd": -49.12,
-        "satu_tahun": -51.57,
-        "tiga_tahun": -54.71
+        "harian": -0.43,
+        "mingguan": -4.56,
+        "bulanan": -2.13,
+        "ytd": -49.34,
+        "satu_tahun": -51.78,
+        "tiga_tahun": -54.23
       },
       "fundamental": {
         "volume_rata3bulan": null,
